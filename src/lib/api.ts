@@ -21,7 +21,7 @@ export interface AuthUser {
 
 const baseURL =
   import.meta.env.VITE_API_BASE ||
-  (import.meta.env.PROD ? 'https://glam-backend-1g6hhc2kk-printlisto.vercel.app/api' : '/api');
+  (import.meta.env.PROD ? 'https://glam-backend-five.vercel.app/api' : '/api');
 
 export const api = axios.create({ baseURL, withCredentials: true, timeout: 20000 });
 
